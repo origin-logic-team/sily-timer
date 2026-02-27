@@ -1,5 +1,17 @@
 <title>SILY_TIMER_LOG</title>
 
+[2026-02-27] 原碼SHA256
+--------------------------------------
+
+[主權存證指紋]
+[STATUS]: SEAP_VERIFIED_OK (ws/olt sync complete)
+SOURCE_MANIFEST_SHA256: 
+ba5217087045dc98b56d1076fc2943bac4e2a4cd4c666bb6458b768688b286df  tomato_full_2026-02-27.dart
+[驗證環境]
+- Client: Arch Linux / Geany
+- Build: Arch Linux / Flutter SDK
+
+
 [2026-02-22] v1.0.0 - OFFICIAL RELEASE
 --------------------------------------
 
@@ -12,4 +24,5 @@ Sily Timer 1.0.0 正式登場
 
 [2026-02-15] 測試備忘
 --------------------------------------
+
 * 修正了 E-ink 介面在強光下的對比度。
