@@ -1,5 +1,26 @@
 <title>SILY_TIMER_LOG</title>
 
+[2026-09-09] 原碼SHA256
+--------------------------------------
+
+[主權存證指紋]
+[STATUS]: SEAP_VERIFIED_OK (ws/olt sync complete)
+SOURCE_MANIFEST_SHA256: 
+< 9d49b19adc42747031291205c8fdca85bb5e212fda12327fde2fc42f0220202b >  App.svelte
+[驗證環境]
+- Client: Arch Linux / Geany
+- Build: Arch Linux / Capacitor + Svelte (Target SDK 36)
+
+
+[2026-09-09] v1.0.1 - CAPACITOR & SVELTE REFACTORED
+--------------------------------------
+
+Sily Timer 1.0.1 架構全面升級
+- 技術棧遷移：從 Flutter 順利遷移至 Capacitor + Svelte 輕量化架構。
+- 系統規範：升級適配 Android API 36 (Target SDK 36) 規範。
+- 智慧財產權審查：完全清空範例資產與第三方圖示，達到零 IP 風險標準。
+
+
 [2026-02-27] 原碼SHA256
 --------------------------------------
 
